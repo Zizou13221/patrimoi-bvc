@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T09:00:17.194361+00:00",
+  "updated": "2026-12-08T10:00:24.048312+00:00",
   "source": "tradingview",
   "marche": "BVC — Bourse des Valeurs de Casablanca",
   "succes": 82,
   "echecs": 0,
   "cours": {
     "ADH": {
-      "cours": 37.35,
-      "var_pct": -1.71
+      "cours": 37.11,
+      "var_pct": -0.64
     },
     "ADI": {
       "cours": 330.1,
@@ -15,7 +15,7 @@
     },
     "AFI": {
       "cours": 325.0,
-      "var_pct": -0.61
+      "var_pct": 0.0
     },
     "AFM": {
       "cours": 1240.0,
@@ -23,94 +23,94 @@
     },
     "AKT": {
       "cours": 1025.0,
-      "var_pct": -0.49
+      "var_pct": 0.0
     },
     "ALM": {
-      "cours": 1838.0,
-      "var_pct": 1.83
+      "cours": 1835.0,
+      "var_pct": -0.16
     },
     "ARD": {
       "cours": 436.0,
-      "var_pct": 0.02
+      "var_pct": 0.0
     },
     "ATH": {
-      "cours": 57.0,
-      "var_pct": -2.73
+      "cours": 57.1,
+      "var_pct": 0.18
     },
     "ATL": {
-      "cours": 115.0,
-      "var_pct": -1.71
+      "cours": 114.5,
+      "var_pct": -0.43
     },
     "ATW": {
-      "cours": 670.0,
-      "var_pct": -0.74
+      "cours": 673.0,
+      "var_pct": 0.45
     },
     "BCI": {
       "cours": 620.0,
       "var_pct": 0.0
     },
     "BCP": {
-      "cours": 245.0,
-      "var_pct": -1.78
+      "cours": 249.8,
+      "var_pct": 1.96
     },
     "BOA": {
-      "cours": 186.05,
-      "var_pct": -1.04
+      "cours": 186.0,
+      "var_pct": -0.03
     },
     "CAP": {
-      "cours": 208.0,
-      "var_pct": -0.95
+      "cours": 206.45,
+      "var_pct": -0.75
     },
     "CDM": {
       "cours": 926.1,
       "var_pct": -2.41
     },
     "CFG": {
-      "cours": 190.1,
-      "var_pct": 0.05
+      "cours": 193.9,
+      "var_pct": 2.0
     },
     "CIH": {
-      "cours": 316.5,
-      "var_pct": -1.09
+      "cours": 312.0,
+      "var_pct": -1.42
     },
     "CMA": {
-      "cours": 1378.0,
-      "var_pct": -0.14
+      "cours": 1390.0,
+      "var_pct": 0.87
     },
     "CMG": {
-      "cours": 256.0,
-      "var_pct": -0.39
+      "cours": 252.0,
+      "var_pct": -1.56
     },
     "CMT": {
-      "cours": 3598.0,
-      "var_pct": 2.8
+      "cours": 3510.0,
+      "var_pct": -2.45
     },
     "COL": {
-      "cours": 72.0,
-      "var_pct": -0.69
+      "cours": 73.99,
+      "var_pct": 2.76
     },
     "CRS": {
       "cours": 18.85,
-      "var_pct": 1.89
+      "var_pct": 0.0
     },
     "CSR": {
-      "cours": 175.0,
-      "var_pct": -2.18
+      "cours": 177.4,
+      "var_pct": 1.37
     },
     "CTM": {
       "cours": 799.0,
       "var_pct": 0.13
     },
     "DHO": {
-      "cours": 45.99,
-      "var_pct": 1.08
+      "cours": 45.5,
+      "var_pct": -1.07
     },
     "DWAY": {
-      "cours": 738.0,
-      "var_pct": -1.47
+      "cours": 745.0,
+      "var_pct": 0.95
     },
     "DYT": {
-      "cours": 349.95,
+      "cours": 349.9,
       "var_pct": -0.01
     },
     "EQD": {
@@ -119,7 +119,7 @@
     },
     "FBR": {
       "cours": 293.7,
-      "var_pct": -1.11
+      "var_pct": 0.0
     },
     "GAZ": {
       "cours": 3835.0,
@@ -127,31 +127,31 @@
     },
     "GTM": {
       "cours": 575.0,
-      "var_pct": -0.86
+      "var_pct": 0.0
     },
     "HPS": {
-      "cours": 530.0,
-      "var_pct": -0.93
+      "cours": 523.0,
+      "var_pct": -1.32
     },
     "IAM": {
-      "cours": 89.3,
-      "var_pct": 0.11
+      "cours": 89.9,
+      "var_pct": 0.67
     },
     "IBMC": {
       "cours": 45.02,
       "var_pct": -8.12
     },
     "IMO": {
-      "cours": 91.4,
-      "var_pct": -0.63
+      "cours": 91.5,
+      "var_pct": 0.11
     },
     "INV": {
       "cours": 106.5,
       "var_pct": -2.74
     },
     "JET": {
-      "cours": 1410.0,
-      "var_pct": -1.4
+      "cours": 1429.0,
+      "var_pct": 1.35
     },
     "LBV": {
       "cours": 3650.0,
@@ -162,8 +162,8 @@
       "var_pct": -0.38
     },
     "LHM": {
-      "cours": 1609.0,
-      "var_pct": 0.25
+      "cours": 1620.0,
+      "var_pct": 0.68
     },
     "M2M": {
       "cours": 376.1,
@@ -187,27 +187,27 @@
     },
     "MNG": {
       "cours": 1222.0,
-      "var_pct": 0.99
+      "var_pct": 0.0
     },
     "MOX": {
       "cours": 377.85,
       "var_pct": -0.04
     },
     "MSA": {
-      "cours": 785.0,
-      "var_pct": -1.26
+      "cours": 782.0,
+      "var_pct": -0.38
     },
     "MUT": {
-      "cours": 230.0,
-      "var_pct": 0.0
+      "cours": 232.9,
+      "var_pct": 1.26
     },
     "NEJ": {
       "cours": 6041.0,
       "var_pct": 5.98
     },
     "NAKL": {
-      "cours": 45.0,
-      "var_pct": -1.1
+      "cours": 45.69,
+      "var_pct": 1.53
     },
     "OUL": {
       "cours": 1060.0,
@@ -218,16 +218,16 @@
       "var_pct": 0.0
     },
     "RDS": {
-      "cours": 163.0,
-      "var_pct": -1.18
+      "cours": 162.0,
+      "var_pct": -0.61
     },
     "REB": {
       "cours": 88.0,
       "var_pct": -0.01
     },
     "RIS": {
-      "cours": 295.2,
-      "var_pct": -1.27
+      "cours": 294.0,
+      "var_pct": -0.41
     },
     "S2M": {
       "cours": 465.0,
@@ -250,8 +250,8 @@
       "var_pct": 0.0
     },
     "SMI": {
-      "cours": 3500.0,
-      "var_pct": -2.78
+      "cours": 3560.0,
+      "var_pct": 1.71
     },
     "SNA": {
       "cours": 46.33,
@@ -262,8 +262,8 @@
       "var_pct": 1.22
     },
     "SOT": {
-      "cours": 305.0,
-      "var_pct": -3.17
+      "cours": 309.95,
+      "var_pct": 1.62
     },
     "SRM": {
       "cours": 437.9,
@@ -274,36 +274,36 @@
       "var_pct": 0.0
     },
     "T2S": {
-      "cours": 192.4,
-      "var_pct": -1.33
+      "cours": 192.55,
+      "var_pct": 0.08
     },
     "TGC": {
-      "cours": 610.0,
-      "var_pct": -1.13
+      "cours": 615.0,
+      "var_pct": 0.82
     },
     "TMA": {
       "cours": 1280.0,
-      "var_pct": -0.78
+      "var_pct": 0.0
     },
     "TQM": {
-      "cours": 1540.0,
-      "var_pct": -0.65
+      "cours": 1575.0,
+      "var_pct": 2.27
     },
     "UMR": {
       "cours": 188.0,
       "var_pct": 5.03
     },
     "VCN": {
-      "cours": 290.0,
-      "var_pct": -1.69
+      "cours": 290.05,
+      "var_pct": 0.02
     },
     "WAA": {
       "cours": 5600.0,
       "var_pct": 0.0
     },
     "ZDJ": {
-      "cours": 265.0,
-      "var_pct": 6.0
+      "cours": 251.1,
+      "var_pct": -5.25
     },
     "DARI": {
       "cours": 3980.0,
@@ -318,8 +318,8 @@
       "var_pct": 0.0
     },
     "MASI": {
-      "cours": 16647.14,
-      "var_pct": -0.53
+      "cours": 16693.6,
+      "var_pct": 0.28
     },
     "AFG": {
       "cours": 3835.0,
@@ -330,8 +330,8 @@
       "var_pct": 0.0
     },
     "HOL": {
-      "cours": 1609.0,
-      "var_pct": 0.25
+      "cours": 1620.0,
+      "var_pct": 0.68
     }
   }
 }
