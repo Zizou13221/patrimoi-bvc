@@ -80,6 +80,9 @@ from bs4 import BeautifulSoup
 # MDP  = Med Paper
 # Autres
 # FBR  = Fenie Brossette         NAKL = Ennakl
+# Introductions 2026
+# T2S  = T2S Group Holding       NRJ  = Jet Energy
+# LPH  = Laprophan               LBG  = LabelVie Groupe
 
 PATRIMOI_TICKERS = {
     # Banques & Finance
@@ -112,7 +115,11 @@ PATRIMOI_TICKERS = {
     # Autres
     "MDP", "FBR", "NAKL",
     # Services
-    "T2S",   # Trans2S Holding
+    "T2S",   # T2S Group Holding — cotée depuis le 27/07/2026
+    # Introductions en Bourse 2026
+    "NRJ",   # Jet Energy — cotée depuis le 16/11/2026 (IPO à 143 DH)
+    "LPH",   # Laprophan — cotée depuis le 25/11/2026 (IPO à 341 DH)
+    "LBG",   # LabelVie Groupe — 1re cotation prévue le 15/12/2026 (fusion avec Label'Vie)
 }
 
 # ── Alias TradingView → code BVC (TradingView tronque certains tickers) ───────
@@ -307,7 +314,7 @@ def fetch_masi() -> dict | None:
 DIRECT_TV_LOOKUPS = {
     # Exchange BVC sur TradingView = CSEMA: (et non XCAS:) pour ces tickers
     # absents du scanner morocco/scan générique
-    "T2S":  "CSEMA:T2S",   # Trans2S Holding — listing BVC à venir
+    "T2S":  "CSEMA:T2S",   # T2S Group Holding — cotée depuis le 27/07/2026
     "DARI": "CSEMA:DRI",   # Dari Couspate — TV=DRI
     "DIS":  "CSEMA:DIS",   # Diac Salaf SA
     "DLM":  "CSEMA:DLM",   # Delattre Levivier Maroc SA
