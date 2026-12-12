@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12T01:59:08.624501+00:00",
+  "updated": "2026-12-12T12:32:12.199511+00:00",
   "source": "tradingview",
   "marche": "BVC — Bourse des Valeurs de Casablanca",
-  "succes": 82,
+  "succes": 84,
   "echecs": 0,
   "cours": {
     "ADH": {
@@ -173,6 +173,10 @@
       "cours": 1500.0,
       "var_pct": -6.25
     },
+    "LPH": {
+      "cours": 320.0,
+      "var_pct": -0.31
+    },
     "M2M": {
       "cours": 373.0,
       "var_pct": -0.82
@@ -212,6 +216,10 @@
     "NAKL": {
       "cours": 44.6,
       "var_pct": 0.18
+    },
+    "NRJ": {
+      "cours": 210.0,
+      "var_pct": -1.87
     },
     "OUL": {
       "cours": 1013.0,
