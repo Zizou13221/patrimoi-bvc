@@ -20,6 +20,14 @@ import cloudscraper
 
 TROY_OZ_TO_GRAM = 31.1035   # 1 once troy = 31.1035 grammes
 
+# En-têtes de navigateur pour l'appel goldprice.org (manquaient : NameError à chaque run)
+HEADERS_BROWSER = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    ),
+}
+
 # ── Source 1 : 18k.ma (via cloudscraper — contourne Cloudflare) ──────────────
 
 PATTERNS_18K = [
